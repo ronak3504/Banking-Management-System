@@ -1,0 +1,24 @@
+# Build output
+/server
+/client
+/build/
+*.o
+*.dSYM/
+
+# Runtime data (contains user records and logs)
+/data/
+*.log
+
+# Temporary files, core dumps, Python cache
+*.tmp
+*.bak
+*.swp
+core
+core.*
+__pycache__/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
